@@ -1,0 +1,14 @@
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\bin\Debug\net8.0\CSCI-3610 Secure Login.exe
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\bin\Debug\net8.0\CSCI-3610 Secure Login.deps.json
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\bin\Debug\net8.0\CSCI-3610 Secure Login.runtimeconfig.json
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\bin\Debug\net8.0\CSCI-3610 Secure Login.dll
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\bin\Debug\net8.0\CSCI-3610 Secure Login.pdb
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\CSCI-3610 Secure Login.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\CSCI-3610 Secure Login.AssemblyInfoInputs.cache
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\CSCI-3610 Secure Login.AssemblyInfo.cs
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\CSCI-3610 Secure Login.csproj.CoreCompileInputs.cache
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\CSCI-3610 Secure Login.dll
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\refint\CSCI-3610 Secure Login.dll
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\CSCI-3610 Secure Login.pdb
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\CSCI-3610 Secure Login.genruntimeconfig.cache
+C:\Users\Jericho McGowan\source\repos\CSCI-3610 Secure Login\CSCI-3610 Secure Login\obj\Debug\net8.0\ref\CSCI-3610 Secure Login.dll
